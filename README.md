@@ -29,6 +29,7 @@ This is a shortcut path to start studying **Data Science**. Just follow the step
 
 
 ## Sponsors
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
 
 | Sponsor | Pitch |
 | --- | --- |
